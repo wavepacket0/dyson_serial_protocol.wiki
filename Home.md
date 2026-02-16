@@ -1,5 +1,3 @@
-# Dyson V10+ UART Protocol Specification
-
 ## Overview
 
 This wiki documents the **proprietary UART serial protocol** used between Dyson V11 and V15 cordless vacuum cleaners and their battery packs. The protocol runs at 115200 baud (8N1) over a half-duplex UART connection and governs battery telemetry, configuration, and heartbeat polling.
