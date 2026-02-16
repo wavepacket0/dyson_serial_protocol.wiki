@@ -1,5 +1,3 @@
-# Framing
-
 The frame envelope is shared across V10, V11, and V15 — the same structure is used by all generations.
 
 ## Delimiters
